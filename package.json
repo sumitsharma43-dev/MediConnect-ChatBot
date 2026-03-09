@@ -1,0 +1,17 @@
+{
+  "name": "mediconnect-pro",
+  "version": "1.0.0",
+  "description": "AI-powered doctor consultation web app",
+  "main": "index.html",
+  "scripts": {
+    "start": "serve .",
+    "dev": "serve ."
+  },
+  "keywords": ["healthcare", "AI", "doctor", "consultation"],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {
+    "serve": "^14.0.0"
+  }
+}

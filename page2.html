@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>MediConnect Pro – Prescription</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="print-page">
+
+  <div class="print-header">
+    <div class="print-logo">🏥 MediConnect Pro</div>
+    <div class="print-clinic">Dr. Aryan Mehta, MD · General Physician</div>
+    <div class="print-contact">📞 +91 98765 43210 · ✉️ dr.mehta@mediconnect.in</div>
+  </div>
+
+  <hr />
+
+  <div id="printContent">
+    <!-- Prescription content is injected here via script.js -->
+    <p style="color:#94a3b8;text-align:center;padding:40px">
+      No prescription data found. 
+      <a href="index.html">← Go back to consultation</a>
+    </p>
+  </div>
+
+  <div class="print-footer">
+    <p>This prescription is digitally generated via MediConnect Pro AI · Not a substitute for in-person medical advice.</p>
+  </div>
+
+  <script src="script.js"></script>
+  <script>
+    // Load prescription from localStorage if passed
+    const rx = localStorage.getItem('printRx');
+    if (rx) {
+      document.getElementById('printContent').innerHTML = rx;
+      window.print();
+    }
+  </script>
+</body>
+</html>
